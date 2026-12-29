@@ -1,0 +1,411 @@
+/* ==========================================================================
+   OpenAccount Section Styles
+   Premium deep-navy & electric-blue fintech CTA banner + honest preview modal
+   ========================================================================== */
+
+.open-account {
+  padding-block: var(--space-16);
+  background-color: var(--color-bg);
+  scroll-margin-top: calc(var(--navbar-height) + var(--space-4));
+}
+
+.open-account__card {
+  position: relative;
+  overflow: hidden;
+  padding: var(--space-8) var(--space-6);
+  border-radius: var(--radius-2xl);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background:
+    radial-gradient(circle at 86% 18%, rgba(37, 99, 235, 0.34), transparent 46%),
+    radial-gradient(circle at 12% 90%, rgba(124, 58, 237, 0.26), transparent 44%),
+    linear-gradient(135deg, #0B1220 0%, #111F3D 58%, #1B1645 100%);
+  box-shadow: var(--shadow-xl);
+  color: var(--color-text-inverse);
+}
+
+.open-account__grid-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 80% 80% at 75% 40%, #000 10%, transparent 78%);
+  -webkit-mask-image: radial-gradient(
+    ellipse 80% 80% at 75% 40%,
+    #000 10%,
+    transparent 78%
+  );
+}
+
+.open-account__inner {
+  position: relative;
+  z-index: var(--z-base);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-10);
+}
+
+.open-account__content {
+  max-width: 640px;
+}
+
+.open-account__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+  padding: 0.4375rem 1rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(147, 197, 253, 0.28);
+  background-color: rgba(37, 99, 235, 0.16);
+  color: #BFDBFE;
+  font-size: var(--font-label);
+  font-weight: var(--font-semibold);
+  letter-spacing: 0.055em;
+  line-height: var(--leading-none);
+  text-transform: uppercase;
+}
+
+.open-account__eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, #60A5FA, #C4B5FD);
+  flex-shrink: 0;
+}
+
+.open-account__title {
+  margin-bottom: var(--space-4);
+  font-size: var(--font-h2);
+  font-weight: var(--font-bold);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--color-text-inverse);
+}
+
+.open-account__title-accent {
+  background: linear-gradient(120deg, #93C5FD 0%, #DDD6FE 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.open-account__description {
+  margin-bottom: var(--space-8);
+  color: #E2E8F0;
+  font-size: var(--font-body);
+  line-height: var(--leading-relaxed);
+}
+
+.open-account__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.open-account__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: 1rem 1.75rem;
+  border-radius: var(--radius-md);
+  font-size: var(--font-button);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-none);
+  white-space: nowrap;
+  transition: transform var(--transition-fast),
+    box-shadow var(--transition-fast),
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.open-account__btn--primary {
+  background: linear-gradient(135deg, #2563EB 0%, #4F46E5 100%);
+  color: var(--color-text-inverse);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.36);
+}
+
+.open-account__btn--primary:hover {
+  color: var(--color-text-inverse);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(37, 99, 235, 0.45);
+}
+
+.open-account__btn--secondary {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--color-text-inverse);
+}
+
+.open-account__btn--secondary:hover {
+  color: var(--color-text-inverse);
+  border-color: rgba(255, 255, 255, 0.5);
+  background-color: rgba(255, 255, 255, 0.14);
+  transform: translateY(-2px);
+}
+
+.open-account__btn:focus-visible {
+  outline: 2px solid #93C5FD;
+  outline-offset: 3px;
+}
+
+.open-account__btn--primary:active,
+.open-account__btn--secondary:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.open-account__note {
+  color: #CBD5E1;
+  font-size: var(--font-label);
+  line-height: var(--leading-snug);
+}
+
+/* Right Column — Visual Concept Card */
+.open-account__visual {
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: rgba(11, 18, 32, 0.62);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.open-account__visual-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.open-account__visual-title {
+  color: #FFFFFF;
+  font-size: var(--font-secondary);
+  font-weight: var(--font-semibold);
+}
+
+.open-account__visual-badge {
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(196, 181, 253, 0.35);
+  background-color: rgba(124, 58, 237, 0.22);
+  color: #EDE9FE;
+  font-size: 0.75rem;
+  font-weight: var(--font-semibold);
+  white-space: nowrap;
+}
+
+.open-account__steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.open-account__step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.open-account__step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 38px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.35), rgba(124, 58, 237, 0.35));
+  border: 1px solid rgba(147, 197, 253, 0.26);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: var(--font-bold);
+  flex-shrink: 0;
+}
+
+.open-account__step-title {
+  margin-bottom: 0.2rem;
+  color: #FFFFFF;
+  font-size: var(--font-secondary);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-snug);
+}
+
+.open-account__step-desc {
+  color: #CBD5E1;
+  font-size: var(--font-label);
+  line-height: var(--leading-normal);
+}
+
+/* Honest Demo Preview Modal */
+.oa-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  background-color: rgba(11, 18, 32, 0.65);
+  backdrop-filter: blur(4px);
+  animation: modal-backdrop-in 180ms var(--ease-out);
+}
+
+.oa-modal {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  padding: var(--space-8);
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  box-shadow: var(--shadow-xl);
+  color: var(--color-text-primary);
+  animation: modal-panel-in 240ms var(--ease-out);
+}
+
+.oa-modal__close {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text-secondary);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.oa-modal__close:hover {
+  background-color: var(--color-surface-muted);
+  color: var(--color-primary);
+}
+
+.oa-modal__badge {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-size: var(--font-label);
+  font-weight: var(--font-semibold);
+}
+
+.oa-modal__title {
+  margin-bottom: var(--space-3);
+  padding-right: var(--space-8);
+  font-size: var(--font-h3);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+}
+
+.oa-modal__text {
+  margin-bottom: var(--space-6);
+  font-size: var(--font-secondary);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+}
+
+.oa-modal__links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.oa-modal__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.875rem 1.25rem;
+  border-radius: var(--radius-md);
+  font-size: var(--font-button);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-none);
+  transition: transform var(--transition-fast),
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.oa-modal__link--primary {
+  background-color: var(--color-secondary);
+  color: var(--color-text-inverse);
+}
+
+.oa-modal__link--primary:hover {
+  color: var(--color-text-inverse);
+  background-color: var(--color-secondary-hover);
+  transform: translateY(-1px);
+}
+
+.oa-modal__link--secondary {
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+}
+
+.oa-modal__link--secondary:hover {
+  color: var(--color-secondary);
+  border-color: var(--color-secondary);
+  transform: translateY(-1px);
+}
+
+.oa-modal__link--primary:active,
+.oa-modal__link--secondary:active {
+  transform: translateY(0) scale(0.985);
+}
+
+@media (min-width: 640px) {
+  .open-account__card {
+    padding: var(--space-10) var(--space-8);
+  }
+
+  .open-account__actions {
+    flex-direction: row;
+  }
+
+  .open-account__btn {
+    width: auto;
+  }
+
+  .oa-modal__links {
+    flex-direction: row;
+  }
+
+  .oa-modal__link {
+    flex: 1;
+  }
+}
+
+@media (min-width: 768px) {
+  .open-account {
+    padding-block: var(--space-20);
+  }
+}
+
+@media (min-width: 1024px) {
+  .open-account__card {
+    padding: var(--space-16) var(--space-12);
+  }
+
+  .open-account__inner {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: var(--space-12);
+  }
+
+  .open-account__visual {
+    padding: var(--space-8);
+  }
+}

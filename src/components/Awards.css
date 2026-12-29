@@ -1,0 +1,153 @@
+/* ==========================================================================
+   Awards Component Styles
+   Crisp card grid with subtle navy borders, elevation, and gradient accents
+   ========================================================================== */
+
+.awards {
+  padding-block: var(--space-16);
+  background-color: var(--color-bg);
+}
+
+.awards__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+.award-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.75rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.award-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-secondary), var(--color-accent));
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.award-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(37, 99, 235, 0.34);
+  box-shadow: var(--shadow-hover-blue);
+}
+
+.award-card:hover::before {
+  opacity: 1;
+}
+
+.award-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.award-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+  transition: transform var(--transition-base);
+}
+
+.award-card:hover .award-card__icon {
+  transform: scale(1.06);
+}
+
+.award-card__icon--blue {
+  background-color: var(--color-secondary-soft);
+  color: var(--color-secondary);
+}
+
+.award-card__icon--violet {
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+.award-card__year {
+  padding: 0.3125rem 0.75rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-size: var(--font-label);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-none);
+}
+
+.award-card__category {
+  margin-bottom: var(--space-2);
+  font-size: var(--font-label);
+  font-weight: var(--font-semibold);
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  line-height: var(--leading-snug);
+}
+
+.award-card__title {
+  margin-bottom: var(--space-3);
+  font-size: var(--font-h4);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-snug);
+  color: var(--color-primary);
+}
+
+.award-card__description {
+  flex: 1;
+  font-size: var(--font-secondary);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-muted);
+}
+
+.award-card__footer {
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-surface-muted);
+}
+
+.award-card__issuer {
+  font-size: var(--font-label);
+  font-weight: var(--font-medium);
+  color: var(--color-text-secondary);
+}
+
+@media (min-width: 640px) {
+  .awards__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .awards {
+    padding-block: var(--space-20);
+  }
+}
+
+@media (min-width: 1024px) {
+  .awards__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+}

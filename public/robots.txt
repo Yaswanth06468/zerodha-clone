@@ -1,0 +1,6 @@
+# Robots policy for Zerodha Clone (frontend demonstration)
+User-agent: *
+Allow: /
+
+# Uncomment and replace with your actual production domain before deploying:
+# Sitemap: https://REPLACE_WITH_PRODUCTION_DOMAIN/sitemap.xml

@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Global Animations & Motion Utilities
+   Compositor-only transforms and opacity; full prefers-reduced-motion support
+   ========================================================================== */
+
+/* Subtle route entrance — fill-mode left as default (none) so no lingering
+   transform creates a containing block for position: fixed modals. */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.page-transition {
+  animation: page-enter 280ms var(--ease-out);
+}
+
+/* Modal backdrop & dialog entrance */
+@keyframes modal-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-panel-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* Scroll-triggered reveal */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity var(--transition-reveal),
+    transform var(--transition-reveal);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal--visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Shared button arrow micro-motion */
+.btn-arrow {
+  transition: transform var(--transition-fast);
+}
+
+button:hover .btn-arrow,
+a:hover .btn-arrow {
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  button:hover .btn-arrow,
+  a:hover .btn-arrow {
+    transform: none;
+  }
+}
