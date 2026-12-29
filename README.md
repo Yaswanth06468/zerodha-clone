@@ -1,5 +1,7 @@
 # Zerodha Clone
+## 🌐 Live Demo
 
+**Explore the deployed website:** [Zerodha Clone](https://zerd-clone.vercel.app/)
 A modern, original fintech frontend showcase built with **React**, **Vite**, and **React Router DOM**.
 
 > **Note:** Although this project is named *Zerodha Clone*, it uses a completely original visual identity (deep navy `#0B1220`, electric blue `#2563EB`, violet `#7C3AED`, and clean neutral surfaces) and does **not** copy Zerodha's branding, logo, illustrations, or official website design. It is a frontend demonstration project and is not affiliated with Zerodha Broking Ltd.
