@@ -5,6 +5,7 @@ import './styles/variables.css';
 import './styles/reset.css';
 import './styles/global.css';
 import './styles/animations.css';
+import './styles/mobile-dark.css';
 import App from './App';
 
 createRoot(document.getElementById('root')).render(

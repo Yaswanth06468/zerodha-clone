@@ -1,0 +1,1031 @@
+/* ==========================================================================
+   Mobile-Only Dark Theme (<= 767px)
+   Preserves tablet (>= 768px) and desktop (>= 1024px) designs untouched.
+   Uses .app-shell scoping so rules win regardless of lazy CSS chunk order.
+   ========================================================================== */
+
+@media (max-width: 767px) {
+  :root {
+    --color-bg: #0B0E11;
+    --color-surface: #131820;
+    --color-surface-muted: #1A2029;
+    --color-border: #27313D;
+    --color-border-strong: #27313D;
+    --color-text-primary: #FFFFFF;
+    --color-text-secondary: #FFFFFF;
+    --color-text-muted: #A0AAB7;
+    --color-text-subtle: #A0AAB7;
+    --color-secondary: #00C087;
+    --color-secondary-hover: #00A876;
+    --color-secondary-soft: rgba(0, 192, 135, 0.14);
+    --color-accent: #00C087;
+    --color-accent-hover: #00A876;
+    --color-accent-soft: rgba(0, 192, 135, 0.14);
+    --color-success: #00C087;
+    --color-error: #FF5B6E;
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 14px 32px rgba(0, 0, 0, 0.55);
+    --shadow-xl: 0 20px 44px rgba(0, 0, 0, 0.65);
+  }
+
+  html,
+  body,
+  #root,
+  .app-shell {
+    background-color: #0B0E11;
+    color: #FFFFFF;
+  }
+
+  /* ------------------------------------------------------------------------
+     Navbar & Mobile Drawer
+     ------------------------------------------------------------------------ */
+  .app-shell .navbar {
+    background-color: rgba(11, 14, 17, 0.94);
+    border-bottom-color: #27313D;
+  }
+
+  .app-shell .navbar--scrolled {
+    background-color: rgba(19, 24, 32, 0.97);
+    border-bottom-color: #27313D;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+  }
+
+  .app-shell .navbar__brand,
+  .app-shell .navbar__brand:hover {
+    color: #FFFFFF;
+  }
+
+  .app-shell .navbar__wordmark-primary {
+    color: #FFFFFF;
+  }
+
+  .app-shell .navbar__wordmark-secondary {
+    color: #00C087;
+  }
+
+  .app-shell .navbar__toggle {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .navbar__toggle:hover {
+    background-color: #131820;
+    border-color: #00C087;
+  }
+
+  .app-shell .navbar__toggle-line {
+    background-color: #FFFFFF;
+  }
+
+  .app-shell .navbar__backdrop {
+    background-color: rgba(0, 0, 0, 0.65);
+  }
+
+  .app-shell .navbar__mobile {
+    background-color: #131820;
+    border-bottom-color: #27313D;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.6);
+  }
+
+  .app-shell .navbar__mobile-link {
+    color: #A0AAB7;
+  }
+
+  .app-shell .navbar__mobile-link:hover {
+    background-color: #1A2029;
+    color: #FFFFFF;
+  }
+
+  .app-shell .navbar__mobile-link--active {
+    background-color: rgba(0, 192, 135, 0.14);
+    color: #00C087;
+  }
+
+  .app-shell .navbar__cta {
+    background-color: #00C087;
+    color: #0B0E11;
+    box-shadow: 0 6px 18px rgba(0, 192, 135, 0.25);
+  }
+
+  .app-shell .navbar__cta:hover {
+    background-color: #00A876;
+    color: #0B0E11;
+  }
+
+  /* ------------------------------------------------------------------------
+     Shared SectionHeader
+     ------------------------------------------------------------------------ */
+  .app-shell .section-header--light .section-header__eyebrow {
+    background: #1A2029;
+    border-color: #27313D;
+    color: #00C087;
+  }
+
+  .app-shell .section-header__dot {
+    background: #00C087;
+  }
+
+  .app-shell .section-header--light .section-header__title,
+  .app-shell .section-header--dark .section-header__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .section-header--light .section-header__description,
+  .app-shell .section-header--dark .section-header__description {
+    color: #A0AAB7;
+  }
+
+  .app-shell .section-header--light .section-header__note,
+  .app-shell .section-header--dark .section-header__note {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #A0AAB7;
+  }
+
+  /* ------------------------------------------------------------------------
+     Homepage Hero
+     ------------------------------------------------------------------------ */
+  .app-shell .hero {
+    background:
+      radial-gradient(circle at 85% 12%, rgba(0, 192, 135, 0.12), transparent 46%),
+      linear-gradient(180deg, #0B0E11 0%, #131820 100%);
+    border-bottom-color: #27313D;
+  }
+
+  .app-shell .hero__bg-grid {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  }
+
+  .app-shell .hero__eyebrow {
+    background: #1A2029;
+    border-color: #27313D;
+    color: #00C087;
+  }
+
+  .app-shell .hero__eyebrow-dot {
+    background: #00C087;
+    box-shadow: 0 0 0 3px rgba(0, 192, 135, 0.18);
+  }
+
+  .app-shell .hero__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .hero__title-line--accent {
+    background: linear-gradient(125deg, #00C087 0%, #60A5FA 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .app-shell .hero__description {
+    color: #A0AAB7;
+  }
+
+  .app-shell .hero__btn--primary {
+    background: #00C087;
+    color: #0B0E11;
+    box-shadow: 0 10px 24px rgba(0, 192, 135, 0.26);
+  }
+
+  .app-shell .hero__btn--primary:hover {
+    background: #00A876;
+    color: #0B0E11;
+  }
+
+  .app-shell .hero__btn--secondary {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .hero__btn--secondary:hover {
+    background-color: #131820;
+    border-color: #00C087;
+    color: #00C087;
+  }
+
+  .app-shell .hero-card--main {
+    background: #1A2029;
+    border-color: #27313D;
+  }
+
+  .app-shell .hero-card__chart {
+    background-color: #131820;
+    border-color: #27313D;
+  }
+
+  .app-shell .hero-card__tag {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #A0AAB7;
+  }
+
+  .app-shell .hero-card__eyebrow,
+  .app-shell .hero-segment__label {
+    color: #A0AAB7;
+  }
+
+  .app-shell .hero-float {
+    background-color: #1A2029;
+    border-color: #27313D;
+  }
+
+  .app-shell .hero-float__icon--blue {
+    background-color: rgba(0, 192, 135, 0.14);
+    color: #00C087;
+  }
+
+  .app-shell .hero-float__icon--violet {
+    background-color: rgba(255, 91, 110, 0.14);
+    color: #FF5B6E;
+  }
+
+  .app-shell .hero-float__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .hero-float__subtitle {
+    color: #A0AAB7;
+  }
+
+  /* ------------------------------------------------------------------------
+     Awards & Statistics
+     ------------------------------------------------------------------------ */
+  .app-shell .awards {
+    background-color: #0B0E11;
+  }
+
+  .app-shell .award-card {
+    background-color: #1A2029;
+    border-color: #27313D;
+  }
+
+  .app-shell .award-card::before {
+    background: linear-gradient(90deg, #00C087, #38BDF8);
+  }
+
+  .app-shell .award-card:hover {
+    border-color: #00C087;
+  }
+
+  .app-shell .award-card__icon--blue {
+    background-color: rgba(0, 192, 135, 0.14);
+    color: #00C087;
+  }
+
+  .app-shell .award-card__icon--violet {
+    background-color: rgba(255, 91, 110, 0.14);
+    color: #FF5B6E;
+  }
+
+  .app-shell .award-card__year {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #A0AAB7;
+  }
+
+  .app-shell .award-card__category {
+    color: #00C087;
+  }
+
+  .app-shell .award-card__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .award-card__description,
+  .app-shell .award-card__issuer {
+    color: #A0AAB7;
+  }
+
+  .app-shell .award-card__footer {
+    border-top-color: #27313D;
+  }
+
+  .app-shell .statistics {
+    background: #131820;
+    border-block: 1px solid #27313D;
+  }
+
+  .app-shell .stat-card {
+    background-color: #1A2029;
+    border-color: #27313D;
+  }
+
+  .app-shell .stat-card:hover {
+    background-color: #1A2029;
+    border-color: #00C087;
+  }
+
+  .app-shell .stat-card__badge {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #A0AAB7;
+  }
+
+  .app-shell .stat-card__category {
+    color: #00C087;
+  }
+
+  .app-shell .stat-card__label {
+    color: #FFFFFF;
+  }
+
+  .app-shell .stat-card__description,
+  .app-shell .statistics__disclaimer {
+    color: #A0AAB7;
+  }
+
+  /* ------------------------------------------------------------------------
+     Open Account & Modal
+     ------------------------------------------------------------------------ */
+  .app-shell .open-account {
+    background-color: #0B0E11;
+  }
+
+  .app-shell .open-account__card {
+    background: #131820;
+    border-color: #27313D;
+  }
+
+  .app-shell .open-account__eyebrow {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #00C087;
+  }
+
+  .app-shell .open-account__eyebrow-dot {
+    background: #00C087;
+  }
+
+  .app-shell .open-account__title,
+  .app-shell .open-account__visual-title,
+  .app-shell .open-account__step-title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .open-account__title-accent {
+    background: linear-gradient(120deg, #00C087 0%, #93C5FD 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .app-shell .open-account__description,
+  .app-shell .open-account__note,
+  .app-shell .open-account__step-desc {
+    color: #A0AAB7;
+  }
+
+  .app-shell .open-account__visual {
+    background-color: #1A2029;
+    border-color: #27313D;
+  }
+
+  .app-shell .open-account__visual-header {
+    border-bottom-color: #27313D;
+  }
+
+  .app-shell .open-account__visual-badge {
+    background-color: rgba(0, 192, 135, 0.14);
+    border-color: rgba(0, 192, 135, 0.35);
+    color: #00C087;
+  }
+
+  .app-shell .open-account__btn--primary {
+    background: #00C087;
+    color: #0B0E11;
+  }
+
+  .app-shell .open-account__btn--secondary {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .oa-modal {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .oa-modal__close {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .oa-modal__badge {
+    background-color: rgba(0, 192, 135, 0.14);
+    color: #00C087;
+  }
+
+  .app-shell .oa-modal__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .oa-modal__text {
+    color: #A0AAB7;
+  }
+
+  .app-shell .oa-modal__link--primary {
+    background-color: #00C087;
+    color: #0B0E11;
+  }
+
+  .app-shell .oa-modal__link--secondary {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  /* ------------------------------------------------------------------------
+     Footer & Footer Info Modal
+     ------------------------------------------------------------------------ */
+  .app-shell .footer {
+    background-color: #0B0E11;
+    border-top-color: #27313D;
+  }
+
+  .app-shell .footer__wordmark-primary,
+  .app-shell .footer__col-title,
+  .app-shell .footer__copyright {
+    color: #FFFFFF;
+  }
+
+  .app-shell .footer__wordmark-secondary {
+    color: #00C087;
+  }
+
+  .app-shell .footer__description,
+  .app-shell .footer__social-label,
+  .app-shell .footer__link,
+  .app-shell .footer__disclaimer {
+    color: #A0AAB7;
+  }
+
+  .app-shell .footer__link:hover {
+    color: #00C087;
+  }
+
+  .app-shell .footer__social-link {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .footer__social-link:hover {
+    background-color: #131820;
+    border-color: #00C087;
+    color: #00C087;
+  }
+
+  .app-shell .footer__bottom {
+    border-top-color: #27313D;
+  }
+
+  .app-shell .footer-modal {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .footer-modal__close {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .footer-modal__badge {
+    background-color: rgba(0, 192, 135, 0.14);
+    color: #00C087;
+  }
+
+  .app-shell .footer-modal__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .footer-modal__text {
+    color: #A0AAB7;
+  }
+
+  .app-shell .footer-modal__btn {
+    background-color: #00C087;
+    color: #0B0E11;
+  }
+
+  /* ------------------------------------------------------------------------
+     About Page
+     ------------------------------------------------------------------------ */
+  .app-shell .about-hero,
+  .app-shell .about-mission,
+  .app-shell .about-team {
+    background: #131820;
+    border-color: #27313D;
+  }
+
+  .app-shell .about-intro,
+  .app-shell .about-values,
+  .app-shell .about-cta {
+    background-color: #0B0E11;
+  }
+
+  .app-shell .about-hero__eyebrow {
+    background: #1A2029;
+    border-color: #27313D;
+    color: #00C087;
+  }
+
+  .app-shell .about-hero__dot {
+    background: #00C087;
+  }
+
+  .app-shell .about-hero__title,
+  .app-shell .about-hero__panel-title,
+  .app-shell .mission-card__title,
+  .app-shell .value-card__title,
+  .app-shell .team-card__name,
+  .app-shell .about-cta__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .about-hero__description,
+  .app-shell .about-hero__panel-text,
+  .app-shell .about-intro__paragraph,
+  .app-shell .about-intro__item-detail,
+  .app-shell .mission-card__description,
+  .app-shell .value-card__description,
+  .app-shell .team-card__bio,
+  .app-shell .team-card__focus,
+  .app-shell .about-cta__description {
+    color: #A0AAB7;
+  }
+
+  .app-shell .about-hero__panel,
+  .app-shell .about-intro__card,
+  .app-shell .mission-card,
+  .app-shell .value-card,
+  .app-shell .team-card,
+  .app-shell .about-cta__card {
+    background: #1A2029;
+    border: 1px solid #27313D;
+  }
+
+  .app-shell .about-hero__panel-row,
+  .app-shell .about-intro__item {
+    border-bottom-color: #27313D;
+  }
+
+  .app-shell .team-card__footer {
+    border-top-color: #27313D;
+  }
+
+  .app-shell .mission-card__label,
+  .app-shell .team-card__role {
+    color: #00C087;
+  }
+
+  .app-shell .team-card__tag {
+    background-color: rgba(0, 192, 135, 0.14);
+    color: #00C087;
+  }
+
+  .app-shell .about-cta__btn--primary {
+    background: #00C087;
+    color: #0B0E11;
+  }
+
+  .app-shell .about-cta__btn--secondary {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  /* ------------------------------------------------------------------------
+     Products Page & ProductCard
+     ------------------------------------------------------------------------ */
+  .app-shell .products-hero {
+    background: #131820;
+    border-bottom-color: #27313D;
+  }
+
+  .app-shell .products-showcase,
+  .app-shell .products-cta {
+    background-color: #0B0E11;
+  }
+
+  .app-shell .products-hero__eyebrow {
+    background: #1A2029;
+    border-color: #27313D;
+    color: #00C087;
+  }
+
+  .app-shell .products-hero__title,
+  .app-shell .product-card__name,
+  .app-shell .products-cta__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .products-hero__description,
+  .app-shell .product-card__concept,
+  .app-shell .product-card__description,
+  .app-shell .product-card__feature,
+  .app-shell .products-cta__description {
+    color: #A0AAB7;
+  }
+
+  .app-shell .products-hero__pill {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .products-hero__pill:hover {
+    border-color: #00C087;
+    color: #00C087;
+  }
+
+  .app-shell .product-card,
+  .app-shell .products-cta__card {
+    background: #1A2029;
+    border: 1px solid #27313D;
+  }
+
+  .app-shell .product-card__category {
+    background-color: #131820;
+    color: #00C087;
+  }
+
+  .app-shell .product-card__tagline {
+    color: #00C087;
+  }
+
+  .app-shell .product-card__check {
+    color: #00C087;
+  }
+
+  .app-shell .product-card__cta {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .product-card__cta:hover {
+    background-color: #00C087;
+    border-color: #00C087;
+    color: #0B0E11;
+  }
+
+  .app-shell .products-cta__btn--primary {
+    background: #00C087;
+    color: #0B0E11;
+  }
+
+  .app-shell .products-cta__btn--secondary {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  /* ------------------------------------------------------------------------
+     Pricing Page, PricingCard & BrokerageCalculator
+     ------------------------------------------------------------------------ */
+  .app-shell .pricing-hero,
+  .app-shell .pricing-calculator,
+  .app-shell .pricing-faq {
+    background: #131820;
+    border-color: #27313D;
+  }
+
+  .app-shell .pricing-tiers,
+  .app-shell .pricing-charges {
+    background-color: #0B0E11;
+  }
+
+  .app-shell .pricing-hero__eyebrow {
+    background: #1A2029;
+    border-color: #27313D;
+    color: #00C087;
+  }
+
+  .app-shell .pricing-hero__title,
+  .app-shell .pricing-card__segment,
+  .app-shell .charge-card__title,
+  .app-shell .calc__title,
+  .app-shell .calc__label,
+  .app-shell .calc__output-title,
+  .app-shell .calc__total-value {
+    color: #FFFFFF;
+  }
+
+  .app-shell .pricing-hero__description,
+  .app-shell .pricing-card__unit,
+  .app-shell .pricing-card__description,
+  .app-shell .pricing-card__item,
+  .app-shell .charge-card__description,
+  .app-shell .calc__subtitle,
+  .app-shell .calc__sample-hint,
+  .app-shell .pricing-disclaimer {
+    color: #A0AAB7;
+  }
+
+  .app-shell .pricing-hero__notice {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #00C087;
+  }
+
+  .app-shell .pricing-card,
+  .app-shell .charge-card,
+  .app-shell .calc__inputs,
+  .app-shell .pricing-table-wrap,
+  .app-shell .pricing-disclaimer {
+    background-color: #1A2029;
+    border-color: #27313D;
+  }
+
+  .app-shell .pricing-card__rate-wrap {
+    border-bottom-color: #27313D;
+  }
+
+  .app-shell .pricing-card__rate {
+    color: #00C087;
+  }
+
+  .app-shell .pricing-card__badge {
+    background-color: rgba(0, 192, 135, 0.14);
+    color: #00C087;
+  }
+
+  .app-shell .pricing-card__check {
+    color: #00C087;
+  }
+
+  .app-shell .pricing-card__btn {
+    background-color: #00C087;
+    color: #0B0E11;
+  }
+
+  .app-shell .calc__reset,
+  .app-shell .calc__segment-option,
+  .app-shell .calc__sample-hint {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #A0AAB7;
+  }
+
+  .app-shell .calc__segment-option--active {
+    background-color: rgba(0, 192, 135, 0.14);
+    border-color: #00C087;
+    color: #00C087;
+  }
+
+  .app-shell .calc__input {
+    background-color: #0B0E11;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .calc__input:focus {
+    border-color: #00C087;
+    box-shadow: 0 0 0 3px rgba(0, 192, 135, 0.18);
+  }
+
+  .app-shell .calc__prefix {
+    color: #A0AAB7;
+  }
+
+  .app-shell .calc__error {
+    background-color: rgba(255, 91, 110, 0.14);
+    border-color: rgba(255, 91, 110, 0.45);
+    color: #FF5B6E;
+  }
+
+  .app-shell .calc__output {
+    background: #1A2029;
+    border-color: #27313D;
+  }
+
+  .app-shell .calc__metric,
+  .app-shell .calc__total {
+    background-color: #131820;
+    border-color: #27313D;
+  }
+
+  .app-shell .calc__metric-label,
+  .app-shell .calc__subrow,
+  .app-shell .calc__disclaimer {
+    color: #A0AAB7;
+  }
+
+  .app-shell .calc__row--primary .calc__row-label,
+  .app-shell .calc__row--primary .calc__row-value {
+    color: #00C087;
+  }
+
+  .app-shell .calc__sample-pill {
+    background-color: rgba(0, 192, 135, 0.14);
+    border-color: rgba(0, 192, 135, 0.35);
+    color: #00C087;
+  }
+
+  .app-shell .charge-card__code {
+    background-color: #131820;
+    color: #00C087;
+  }
+
+  .app-shell .charge-card__sample {
+    color: #00C087;
+  }
+
+  .app-shell .pricing-table thead th {
+    background-color: #131820;
+    color: #FFFFFF;
+    border-bottom-color: #27313D;
+  }
+
+  .app-shell .pricing-table td {
+    border-bottom-color: #27313D;
+    color: #A0AAB7;
+  }
+
+  .app-shell .pricing-table tbody td:first-child {
+    color: #FFFFFF;
+  }
+
+  /* ------------------------------------------------------------------------
+     Education Page, LearningCard & FAQ
+     ------------------------------------------------------------------------ */
+  .app-shell .edu-hero,
+  .app-shell .edu-resources,
+  .app-shell .edu-pathway {
+    background: #131820;
+    border-color: #27313D;
+  }
+
+  .app-shell .edu-topics,
+  .app-shell .edu-faq {
+    background-color: #0B0E11;
+  }
+
+  .app-shell .edu-hero__eyebrow {
+    background: #1A2029;
+    border-color: #27313D;
+    color: #00C087;
+  }
+
+  .app-shell .edu-hero__title,
+  .app-shell .topic-card__title,
+  .app-shell .learning-card__title,
+  .app-shell .pathway-step__title,
+  .app-shell .edu-disclaimer__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .edu-hero__description,
+  .app-shell .topic-card__summary,
+  .app-shell .topic-card__point,
+  .app-shell .learning-card__summary,
+  .app-shell .learning-card__format,
+  .app-shell .learning-card__list-item,
+  .app-shell .pathway-step__description,
+  .app-shell .pathway-step__duration,
+  .app-shell .edu-disclaimer__text {
+    color: #A0AAB7;
+  }
+
+  .app-shell .edu-hero__notice {
+    background-color: #1A2029;
+    border-color: #27313D;
+    color: #00C087;
+  }
+
+  .app-shell .topic-card,
+  .app-shell .learning-card,
+  .app-shell .pathway-step,
+  .app-shell .edu-disclaimer {
+    background: #1A2029;
+    border: 1px solid #27313D;
+  }
+
+  .app-shell .topic-card__list,
+  .app-shell .learning-card__footer,
+  .app-shell .pathway-step__duration {
+    border-top-color: #27313D;
+  }
+
+  .app-shell .learning-card__level {
+    background-color: rgba(0, 192, 135, 0.14);
+    color: #00C087;
+  }
+
+  .app-shell .learning-card__tag {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #A0AAB7;
+  }
+
+  .app-shell .learning-card__toggle,
+  .app-shell .pathway-step__phase {
+    color: #00C087;
+  }
+
+  .app-shell .edu-disclaimer__btn--primary {
+    background-color: #00C087;
+    color: #0B0E11;
+  }
+
+  .app-shell .edu-disclaimer__btn--secondary {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+
+  .app-shell .faq__item {
+    background-color: #1A2029;
+    border-color: #27313D;
+  }
+
+  .app-shell .faq__item--open {
+    border-color: #00C087;
+  }
+
+  .app-shell .faq__trigger {
+    color: #FFFFFF;
+  }
+
+  .app-shell .faq__trigger:hover {
+    background-color: #131820;
+  }
+
+  .app-shell .faq__item--open .faq__trigger {
+    color: #00C087;
+  }
+
+  .app-shell .faq__icon {
+    background-color: #131820;
+    color: #A0AAB7;
+  }
+
+  .app-shell .faq__item--open .faq__icon {
+    background-color: rgba(0, 192, 135, 0.16);
+    color: #00C087;
+  }
+
+  .app-shell .faq__answer {
+    color: #A0AAB7;
+  }
+
+  /* ------------------------------------------------------------------------
+     404 Fallback & ErrorBoundary
+     ------------------------------------------------------------------------ */
+  .app-shell .placeholder-page,
+  .app-shell .error-boundary {
+    background-color: #0B0E11;
+  }
+
+  .app-shell .placeholder-page__label {
+    background-color: rgba(255, 91, 110, 0.14);
+    color: #FF5B6E;
+  }
+
+  .app-shell .placeholder-page__title,
+  .app-shell .error-boundary__title {
+    color: #FFFFFF;
+  }
+
+  .app-shell .placeholder-page__description,
+  .app-shell .error-boundary__description {
+    color: #A0AAB7;
+  }
+
+  .app-shell .placeholder-link {
+    color: #00C087;
+  }
+
+  .app-shell .error-boundary__card {
+    background-color: #1A2029;
+    border-color: #27313D;
+  }
+
+  .app-shell .error-boundary__badge {
+    background-color: rgba(255, 91, 110, 0.14);
+    color: #FF5B6E;
+  }
+
+  .app-shell .error-boundary__btn--primary {
+    background-color: #00C087;
+    color: #0B0E11;
+  }
+
+  .app-shell .error-boundary__btn--secondary {
+    background-color: #131820;
+    border-color: #27313D;
+    color: #FFFFFF;
+  }
+}
